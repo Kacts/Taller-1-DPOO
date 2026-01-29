@@ -1,0 +1,13 @@
+tipo:Extra:10000:50.0
+tipo:Low:5000:140.0
+tipo:Disel:9000:100.0
+tipo:Normal:7000:150.0
+surtidor:Tomas:Extra:0.0:Low:0.0:Disel:0.0:Normal:0.0
+surtidor:Romeo:Extra:0.0:Low:0.0:Disel:0.0:Normal:0.0
+surtidor:Tomas:Extra:0.0:Low:0.0:Disel:0.0:Normal:0.0
+surtidor:Juan:Extra:0.0:Low:0.0:Disel:0.0:Normal:0.0
+empleado:Tomas:0
+empleado:Petra:0
+empleado:Juan:0
+empleado:Carlos:0
+empleado:Romeo:0
